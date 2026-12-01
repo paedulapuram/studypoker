@@ -22,6 +22,11 @@ No build step or dependencies are required.
 
 GitHub Pages publishes the root of the `main` branch. Update `index.html` and push to `main` to deploy changes.
 
-## Privacy and progress
+## Demo accounts and progress
 
-Progress and saved questions stay in browser local storage on the current device. There are no accounts, analytics, API requests, or cloud progress synchronization. Clearing site data resets progress. Browser settings may prevent persistence.
+Sign in with `admin` / `admin`, or use Sign up to create a local demo account.
+Accounts and per-user progress are stored in IndexedDB on the current browser and origin. Sessions last in the current browser tab across reloads until sign-out. New passwords are stored as salted PBKDF2 hashes. Existing anonymous local-storage progress is imported into the admin account on its first login.
+
+This is a static, client-side demo, not production authentication. There is no server-side access control, password reset, or cross-device synchronization. Use demo passwords only. Clearing browser site data removes accounts and progress. A shared backend and real authentication must replace this layer before storing sensitive information.
+
+There are no analytics, payments, or external API calls.
