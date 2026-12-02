@@ -4,12 +4,13 @@ An interactive nine-player preflop study-room prototype.
 
 ## Demo
 
-- 47 playable hands across premium hands, other pairs, broadways, suited aces and suited connectors.
+- 52 playable hands across premium hands, other pairs, broadways, suited aces, suited connectors and weak offsuit hands.
 - All nine positions, with valid situations filtered by seat.
 - One to three limpers, an open with callers, 3-bets and 4-bets.
 - Direct hints, decision reviews, scripted bot replay and a saved notebook.
 - Every listed hand supports hints, review, replay and per-hand saved progress.
 - Non-premium practice lines use simplified position- and situation-aware rules, including folds and calls.
+- Fold practice includes 72o, 92o, 83o, T4o and J3o, with free checks in the big blind against limpers.
 - Fixed early-tournament setup: 100 BB starting stacks and no ante.
 
 Coaching lines are illustrative UI examples, not verified solver recommendations. Bot responses are scripted. No real-money play or payments.
