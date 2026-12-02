@@ -41,7 +41,7 @@ body #aa-room .seat[data-seat="9"] .cards{left:calc(50% - 32px)}
 </style><style>
 body #aa-room .seat[data-seat="4"] .cards{left:calc(50% + 14px)}
 body #aa-room .seat[data-seat="6"] .cards{left:calc(50% - 14px)}
-</style></head><body><section id="auth-screen" aria-label="StudyPoker account">
+</style><link rel="stylesheet" href="stack-module.css"></head><body><section id="auth-screen" aria-label="StudyPoker account">
 <div class="brand">StudyPoker ♠</div><h1 id="auth-title">Welcome to StudyPoker</h1><p>Pick up your practice where you left off.</p>
 <div class="auth-tabs" aria-label="Account action"><button id="auth-login-tab" type="button" aria-pressed="true">Sign in</button><button id="auth-signup-tab" type="button" aria-pressed="false">Sign up</button></div>
 <form id="auth-form"><label>Username<input name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="30" required></label><label>Password<input id="auth-password" name="password" type="password" autocomplete="current-password" required></label><label id="auth-confirm-label" hidden>Confirm password<input id="auth-confirm" name="confirm" type="password" autocomplete="new-password"></label><p id="auth-error" role="alert" hidden></p><button id="auth-submit" type="submit">Sign in</button></form>
@@ -68,6 +68,7 @@ const root=document.getElementById('aa-room'),q=id=>root.querySelector('#aa-'+id
 const positions=['UTG','UTG+1','MP','LJ','HJ','CO','BTN','SB','BB'];
 const hands={AA:{cards:['A♠','A♥'],name:'Pocket aces'},KK:{cards:['K♠','K♥'],name:'Pocket kings'},QQ:{cards:['Q♠','Q♥'],name:'Pocket queens'},JJ:{cards:['J♠','J♥'],name:'Pocket jacks'},AKs:{cards:['A♠','K♠'],name:'Ace-king suited'},AKo:{cards:['A♠','K♥'],name:'Ace-king offsuit'}};
 const categories={premium:['AA','KK','QQ','JJ','AKs','AKo'],pairs:['TT','99','88','77','66','55','44','33','22'],broadway:['AQs','AQo','AJs','AJo','ATs','ATo','KQs','KQo','KJs','KJo','KTs','KTo','QJs','QJo','QTs','QTo','JTs','JTo'],aces:['A9s','A8s','A7s','A6s','A5s','A4s','A3s','A2s'],connectors:['T9s','98s','87s','76s','65s','54s'],positional:['K9s','Q9s','J9s','T8s','97s','86s','A9o','A8o','K9o','Q9o'],foldpractice:['72o','92o','83o','T4o','J3o']};
+window.studyPokerCategories=categories;
 for(const list of Object.values(categories))for(const h of list)if(!hands[h])hands[h]={cards:[h[0]+'♠',h[1]+(h.endsWith('s')?'♠':'♥')],name:h.length===2?'Pocket '+h:h.endsWith('s')?'Suited':'Offsuit'};
 function category(){return Object.keys(categories).find(c=>categories[c].includes(state.hand))||'premium'}
 const titles={limp2:'Two limpers',limp3:'Three limpers',callers1:'Raise + one caller',callers2:'Raise + two callers',callers3:'Raise + three callers',threebet:'Open + 3-bet ahead',fourbet:'Open / 3-bet / 4-bet',open:'Folds to me',limp:'Someone limps',raise:'Someone raises',reraise:'Facing a re-raise'};
@@ -162,4 +163,4 @@ q('position').onchange=e=>start(Number(e.target.value));q('category').onchange=e
 start(state.position,state.situation,false);
 })();
 </script>
-</body></html>
+<script src="stack-module.js"></script></body></html>

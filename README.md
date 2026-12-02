@@ -33,3 +33,11 @@ Accounts and per-user progress are stored in IndexedDB on the current browser an
 This is a static, client-side demo, not production authentication. There is no server-side access control, password reset, or cross-device synchronization. Use demo passwords only. Clearing browser site data removes accounts and progress. A shared backend and real authentication must replace this layer before storing sensitive information.
 
 There are no analytics, payments, or external API calls.
+
+## Stack module
+
+Use the Stacks tab for chip-stack, in-the-money and final-table practice. Presets include leader, third in chips, average, 15 BB, 10 BB, second shortest and shortest. All nine starting stacks and their average/high/low are shown. Short-stack unopened drills offer shove/fold; deeper stacks retain a normal raise; facing an all-in uses call/fold and an explicit opponent stack.
+
+Stage rules are illustrative heuristics, not computed ICM, Nash equilibrium or solver ranges. The lesson assumptions show example payouts, no ante, and the action setup. No actual prize-equity calculation is performed. General payout-pressure background: https://www.pokerstars.com/poker/learn/lesson/icm-and-its-impact-on-tournaments/
+
+Stack-module selections and reviewed scenario keys are stored separately per demo username in localStorage. The original practice module continues to use IndexedDB. Both remain local to the browser and origin.
