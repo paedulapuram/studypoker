@@ -4,11 +4,12 @@ An interactive nine-player preflop study-room prototype.
 
 ## Demo
 
-- Premium hands: AA, KK, QQ, JJ, AK suited and AK offsuit.
+- 47 playable hands across premium hands, other pairs, broadways, suited aces and suited connectors.
 - All nine positions, with valid situations filtered by seat.
 - One to three limpers, an open with callers, 3-bets and 4-bets.
 - Direct hints, decision reviews, scripted bot replay and a saved notebook.
-- Other hand categories are previews, not completed coaching lessons.
+- Every listed hand supports hints, review, replay and per-hand saved progress.
+- Non-premium practice lines use simplified position- and situation-aware rules, including folds and calls.
 - Fixed early-tournament setup: 100 BB starting stacks and no ante.
 
 Coaching lines are illustrative UI examples, not verified solver recommendations. Bot responses are scripted. No real-money play or payments.
